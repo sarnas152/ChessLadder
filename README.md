@@ -1,4 +1,4 @@
-# ♟️ Chess Ladder: Road to CM — The Complete Chess Thinking System
+# Chess Ladder: Road to CM — The Complete Chess Thinking System
 
 > **Play with a plan. Calculate with purpose. Evaluate accurately. Convert with precision.**
 
