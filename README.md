@@ -2,7 +2,7 @@
 
 > **Play with a plan. Calculate with purpose. Evaluate accurately. Convert with precision.**
 
-A comprehensive, 74-page practical masterclass taking you from the opening moves to endgame conversion. Designed to bridge the gap between knowing isolated chess rules and applying a structured, repeatable thought process during serious games.
+A comprehensive, practical masterclass taking you from the opening moves to endgame conversion. Designed to bridge the gap between knowing isolated chess rules and applying a structured, repeatable thought process during serious games.
 
 ---
 
